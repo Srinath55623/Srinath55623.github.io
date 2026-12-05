@@ -1,0 +1,7 @@
+// Replace the placeholders below before final submission.
+window.PORTFOLIO_CONFIG = {
+  analyticsId: "G-REPLACE_ME", // Your GA4 web stream Measurement ID
+  email: "", // Your preferred public contact email (optional)
+  linkedin: "", // Full LinkedIn profile URL
+  resumeUrl: "" // e.g. assets/Srinath_Manda_Resume.pdf after you add your PDF
+};
